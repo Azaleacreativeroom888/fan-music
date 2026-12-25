@@ -168,6 +168,40 @@
     }
     .ranking-title { font-size: 0.95rem; font-weight: 700; }
     .ranking-arrow { color: var(--pink-hot); font-size: 1.2rem; flex-shrink: 0; }
+
+    /* LINK BOX */
+    .link-box {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--warm-white);
+      border: 2px solid var(--pink-pale);
+      border-radius: 16px;
+      padding: 1.1rem 1.3rem;
+      text-decoration: none;
+      color: var(--text-dark);
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .link-box:hover {
+      transform: translateY(-3px);
+      border-color: var(--pink-soft);
+      box-shadow: 0 8px 24px rgba(255,79,163,0.12);
+    }
+    .link-box-icon {
+      font-size: 1.6rem;
+      width: 48px;
+      height: 48px;
+      background: var(--green-mint);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .link-box-text { flex: 1; }
+    .link-box-title { display: block; font-family: 'Fredoka', sans-serif; font-size: 1.05rem; font-weight: 700; }
+    .link-box-desc { display: block; font-size: 0.8rem; color: var(--text-mid); margin-top: 0.1rem; }
+    .link-box-arrow { color: var(--pink-hot); font-size: 1.2rem; flex-shrink: 0; }
   </style>
 </head>
 <body>
@@ -207,18 +241,31 @@
 
     <!-- ビルボードランキングの感想 -->
     <div class="section-block">
-      <h2 class="section-heading green">🏆 記事</h2>
+      <h2 class="section-heading green">🏆 Billboard Ranking 感想</h2>
       <div class="ranking-list">
 
         <a href="ranking1.html" class="ranking-item">
           <div class="ranking-item-left">
-            <span class="ranking-date">2000年</span>
-            <span class="ranking-title">2000年の音楽ランキング（アメリカ）</span>
+            <span class="ranking-date">2000-01-01</span>
+            <span class="ranking-title">2000年のランキング</span>
           </div>
           <span class="ranking-arrow">→</span>
         </a>
 
       </div>
+    </div>
+
+    <!-- リンクボックス -->
+    <div class="section-block">
+      <h2 class="section-heading">🎸 その他</h2>
+      <a href="report1.html" class="link-box">
+        <div class="link-box-icon">🎸</div>
+        <div class="link-box-text">
+          <span class="link-box-title">コードについて</span>
+          <span class="link-box-desc">コードの種類と、使われている曲の組み分け</span>
+        </div>
+        <span class="link-box-arrow">→</span>
+      </a>
     </div>
 
   </main>
